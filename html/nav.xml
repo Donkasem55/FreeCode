@@ -5,7 +5,7 @@
 </head>
 <body>
 	<div class="heading blurred">
-		<div class="headText"><h1>Freecode</h1></div>
+		<div class="headText"><h1>FreeCode</h1></div>
 		<div class="nav">
 			<a href="index.html" class="active"><b>Home</b></a>
 			<a href="index.html"><b>Test</b></a>

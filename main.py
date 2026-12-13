@@ -6,7 +6,7 @@ from parser import parsefle
 if sys.argv[1:] == []:
 	port = 8000
 else:
-	port = sys.argv[1]
+	port = int(sys.argv[1])
 
 def getpage(filename, path):
 	html = parsefle("html/" + filename)

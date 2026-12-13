@@ -4,5 +4,13 @@
 	<div class="home">
 		<h1>Hello FreeCode!</h1>
 	</div>
+	<div class="homeContent">
+		<div class="intro">
+			<div class="roundedLogo">
+				<img src="logo.svg" alt="FreeCode Logo" height="150"/>
+			</div>
+			<p>FreeCode is a free-to-use platform that teaches coding through gamified lessons. To begin, create an account:</p>
+		</div>
+	</div>
 </body>
 </xml>
