@@ -9,7 +9,12 @@
 			<div class="roundedLogo">
 				<img src="logo.svg" alt="FreeCode Logo" height="150"/>
 			</div>
-			<p>FreeCode is a free-to-use platform that teaches coding through gamified lessons. To begin, create an account:</p>
+			<div class="introText">
+				<p>
+					FreeCode is a free-to-use platform that teaches coding through gamified lessons.<br />
+					To begin, create an account:
+				</p>
+			</div>
 		</div>
 	</div>
 </body>
