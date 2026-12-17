@@ -37,25 +37,23 @@ def compile(xml):
 			for j in i.attrib:
 				h += f" {j}=\"{i.attrib[j]}\""
 			h += ">"
-			f = compile(i)
-
-			for j in f[0]:
-				if i.tag not in ["a", "button"]:
-					h += "\n"
-				h += j
-			for j in f[1]:
-				if i.tag not in ["a", "button"]:
-					h += "\n"
-				h += j
-			if i.text:
-				h += i.text.replace("\n", "").replace("\t", "")
-			for child in i:
-				if child.tail:
-					h += child.tail.replace("\n", "").replace("\t", "")
-			if i.tag == "div":
-				h += "\n"
 			if i.tag not in ["br","img","hr","input"]:
+				if i.text:
+					h += i.text.replace("\n", "").replace("\t", "")
+				f = compile(i)
+				for j in f[0]:
+					if i.tag not in ["a", "button","br","img","hr","input"]:
+						h += "\n"
+					h += j
+				for j in f[1]:
+					if i.tag not in ["a", "button","br","img","hr","input"]:
+						h += "\n"
+					h += j
+				if i.tag == "div":
+					h += "\n"
 				h += f"</{i.tag}>"
+			if i.tail:
+				h += i.tail.replace("\n", "").replace("\t", "")
 			body.append(h)
 
 	return head, body
