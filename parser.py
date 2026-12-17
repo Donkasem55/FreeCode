@@ -49,9 +49,13 @@ def compile(xml):
 				h += j
 			if i.text:
 				h += i.text.replace("\n", "").replace("\t", "")
+			for child in i:
+				if child.tail:
+					h += child.tail.replace("\n", "").replace("\t", "")
 			if i.tag == "div":
 				h += "\n"
-			h += f"</{i.tag}>"
+			if i.tag not in ["br","img","hr","input"]:
+				h += f"</{i.tag}>"
 			body.append(h)
 
 	return head, body
