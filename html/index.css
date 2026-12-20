@@ -49,9 +49,46 @@ body {
 .intro {
 	display: inline-flex;
     align-items: center;
-    gap: 20px;
+	box-sizing:border-box;
+    gap: 40px;
 	font-size:larger;
 	font-weight: bold;
+}
+
+.introText .introButton {
+	display: flex;
+	gap:45px;
+	justify-content: left;
+	align-items: center;
+}
+
+#signIn {
+	background-color: rgba(255, 86, 86, 0.666);
+	border-radius: 15px;
+	padding: 12px 45px;
+	font-size: 1rem;
+	font-weight: bolder;
+	font-family: inherit; 
+	border: none;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+#signIn:hover {
+	background-color: rgba(255, 86, 86, 0.9);
+}
+#signUp {
+	background-color: rgba(255, 255, 255, 0.666);
+	border-radius: 15px;
+	padding: 12px 45px;
+	font-size: 1rem;
+	font-weight: bolder;
+	font-family: inherit; 
+	border: none;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+#signUp:hover {
+	background-color: rgba(255, 255, 255,0.9);
 }
 
 .introText {
