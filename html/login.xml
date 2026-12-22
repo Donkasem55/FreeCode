@@ -1,0 +1,24 @@
+<xml>
+<include src="html/nav.xml" />
+<body>
+	<div class="home">
+		<h1>Login</h1>
+	</div>
+	<div class="homeContent">
+		<div class="intro">
+			<div class="introText">
+				<p>
+					Log into FreeCode: <br />
+				</p>
+				<form action="/userLogin" method="POST">
+					<label for="username">Username: </label><br />
+					<input type="text" required="true" id="username" name="username" value="Username" /><br />
+					<label for="password">Password: </label><br />
+					<input type="text" required="true" id="password" name="password" value="Password" /><br />
+					<input type="submit" value="Submit" />
+				</form>
+			</div>
+		</div>
+	</div>
+</body>
+</xml>
