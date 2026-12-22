@@ -1,19 +1,14 @@
 <xml>
 <include src="html/nav.xml" />
 <body>
-	<div class="home">
-		<h1>Hello FreeCode!</h1>
-	</div>
 	<div class="homeContent">
 		<div class="intro">
 			<div class="roundedLogo">
 				<img src="logo.svg" alt="FreeCode Logo" height="150"/>
 			</div>
 			<div class="introText">
-				<p>
-					FreeCode is a free-to-use platform that teaches coding through gamified lessons.<br />
-					To begin, create an account:
-				</p>
+				<p>FreeCode is a free-to-use platform that teaches coding through gamified lessons.</p>
+				<p>To begin, create an account:</p>
 			</div>
 		</div>
 	</div>

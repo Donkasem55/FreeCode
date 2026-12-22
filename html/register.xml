@@ -1,0 +1,20 @@
+<xml>
+<include src="html/nav.xml" />
+<body>
+	<div class="homeContent">
+		<div class="intro">
+			<div class="introText">
+				<form action="/userRegister" method="POST">
+					<label for="username">Username: </label><br />
+					<input type="text" required="true" id="username" name="username" /><br />
+					<label for="password">Password: </label><br />
+					<input type="text" required="true" id="password" name="password" /><br />
+					<label for="password2">Confirm Password: </label><br />
+					<input type="text" required="true" id="password2" name="password2" /><br />
+					<input type="submit" value="Register Account" class="submitbtn" />
+				</form>
+			</div>
+		</div>
+	</div>
+</body>
+</xml>

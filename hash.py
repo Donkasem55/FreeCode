@@ -1,6 +1,7 @@
 from hashlib import scrypt
 import os
 
+
 def hash(password):
 	salt = os.urandom(16)
 	pwhash = scrypt(
@@ -26,7 +27,6 @@ def validate(password, pwhashed):
 		return True
 	else:
 		return False
-
 
 
 
