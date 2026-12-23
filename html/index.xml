@@ -12,10 +12,7 @@
 			<div class="introText">
 				<p>
 					FreeCode is a free-to-use platform that teaches coding through gamified lessons.<br />
-					To begin, create an account:<br />
-					<div class="introButton">
-						<button id="signUp">Sign Up!</button> <button id="signIn">Log in</button>
-					</div>
+					To begin, create an account.
 				</p>
 			</div>
 		</div>

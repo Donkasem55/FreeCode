@@ -23,8 +23,13 @@ def homepage():
 	return page.replace("{titlesign}", "Home")
 
 def course(path):
-	if path[-1] in ["coursetest.html"]:
-		return (getpage(f"{path[-1].replace(".html","")}.xml", []), "200 OK")
+	if len(path) == 1:
+		page = getpage("course.xml", [])
+		return (page.replace("{titlesign}", "Course List"), "200 OK")
+	elif path[-1] in ["python.html"]: #to be replaced with actual courses.
+		name = path[-1].replace(".html","")
+		page = getpage(f"{name}.xml", [])
+		return (page.replace("{titlesign}",name.capitalize()), "200 OK")
 	else:
 		return (f"Course '{path[-1]}' not found.", "404 Not Found")
 

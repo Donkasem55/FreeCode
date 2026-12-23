@@ -7,8 +7,12 @@
 	<div class="heading blurred">
 		<div class="headText"><h1>FreeCode</h1></div>
 		<div class="nav">
-			<a href="/" class="active"><b>Home</b></a>
-			<a href="/course/coursetest.html"><b>Test</b></a>
+			<a href="/home" class="active"><b>Home</b></a>
+			<a href="/course"><b>Courses</b></a>
+		</div>
+		<div class="navr">
+			<a href="/login"><b>Login</b></a>
+			<a href="/register"><b>Register</b></a>
 		</div>
 	</div>
 </body>
