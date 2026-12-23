@@ -23,8 +23,10 @@ def homepage():
 	return page.replace("{titlesign}", "Home")
 
 def course(path):
-	
-	return (f"{path}", "200 OK")
+	if path[-1] in ["coursetest.html"]:
+		return (getpage(f"{path[-1].replace(".html","")}.xml", []), "200 OK")
+	else:
+		return (f"Course '{path[-1]}' not found.", "404 Not Found")
 
 def server(environ, start_response):
 	path_info = environ['PATH_INFO']
