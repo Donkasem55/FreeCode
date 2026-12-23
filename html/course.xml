@@ -1,0 +1,20 @@
+<xml>
+<include src="html/nav.xml" />
+<body>
+	<div class="home">
+		<h1>Python: Your First Lesson</h1>
+	</div>
+	<div class="homeContent">
+		<h2>Conditions</h2>
+		<p>An <code>if</code> statement runs a block of code when its condition is true.</p>
+		<pre><code>x = 2
+if x &lt; 3:
+    print("Hello!")</code></pre>
+		<h3>What will this program print?</h3>
+		<details>
+			<summary>Reveal answer</summary>
+			<p><code>Hello!</code> is printed because 2 is less than 3.</p>
+		</details>
+	</div>
+</body>
+</xml>

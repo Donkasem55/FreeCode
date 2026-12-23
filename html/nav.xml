@@ -1,5 +1,5 @@
 <xml>
-<css src="xml/index.css" />
+<css src="/index.css" />
 <head>
 	<title>FreeCode | {titlesign}</title>
 </head>
@@ -7,8 +7,8 @@
 	<div class="heading blurred">
 		<div class="headText"><h1>FreeCode</h1></div>
 		<div class="nav">
-			<a href="index.html" class="active"><b>Home</b></a>
-			<a href="index.html"><b>Test</b></a>
+			<a href="/" class="{homeactive}"><b>Home</b></a>
+			<a href="/course/python" class="{courseactive}"><b>Python</b></a>
 		</div>
 	</div>
 </body>
