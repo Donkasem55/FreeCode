@@ -43,7 +43,7 @@ def server(environ, start_response):
 	CT = "text/html"
 
 	if request_method == "GET":
-		if path == []:
+		if path == [] or path[0] == "home":
 			response_body = homepage().encode("utf-8")
 			status = "200 OK"
 		elif path[0] == "course":
